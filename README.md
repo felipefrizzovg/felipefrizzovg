@@ -12,10 +12,6 @@ Desenvolvimento assistido por IA no dia a dia (Claude Code, MCP) · Brasília/DF
 
 ## Produtos que construí
 
-**Glo** · sistema de gestão para clínicas de estética, em produção com clínicas reais
-Agenda, link público de agendamento, controle de retornos e histórico de clientes.
-`Next.js (App Router)` `TypeScript` `Supabase` `shadcn/ui` `Tailwind` `Stripe` `Resend` `Vitest` `Vercel` · repositório privado
-
 **Meu Financeiro** · app de finanças pessoais (PWA), em produção
 Projeção de saldo dia a dia, faturas de cartão, totais do mês e do ano. Tem um **servidor MCP próprio**: um assistente de IA consulta saldos, totais e lançamentos e registra movimentações direto no app.
 `Next.js 14` `TypeScript` `Supabase (RLS)` `Zod` `Tailwind` `Vitest` `MCP` `Vercel` · repositório privado
